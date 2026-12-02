@@ -823,7 +823,7 @@
     const rawHash = parts.length > 1 ? parts[1] : '';
 
     if (lang === 'en') {
-      const USA_ORIGIN = 'https://jypesausa.com';
+      const USA_ORIGIN = 'https://shop.jypesausa.com';
       if (base === '/' || base === '') return USA_ORIGIN + '/' + (rawHash ? '#' + rawHash : '');
       if (base === '/nosotros') return USA_ORIGIN + '/about-us' + (rawHash ? '#' + rawHash : '');
       if (base === '/contacto') return USA_ORIGIN + '/contact' + (rawHash ? '#' + rawHash : '');
