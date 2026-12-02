@@ -823,7 +823,7 @@
     const rawHash = parts.length > 1 ? parts[1] : '';
 
     if (lang === 'en') {
-      const USA_ORIGIN = 'https://shop.jypesausa.com';
+      const USA_ORIGIN = 'https://jypesausa.com';
       if (base === '/' || base === '') return USA_ORIGIN + '/' + (rawHash ? '#' + rawHash : '');
       if (base === '/nosotros') return USA_ORIGIN + '/about-us' + (rawHash ? '#' + rawHash : '');
       if (base === '/contacto') return USA_ORIGIN + '/contact' + (rawHash ? '#' + rawHash : '');
@@ -1255,7 +1255,7 @@ ${desktopProductsHtml}
                         <span class="lang-flag">🇲🇽</span>
                         <span class="lang-name">Español</span>
                     </a>
-                    <a href="https://jypesausa.com" class="lang-option ${lang === 'en' ? 'active' : ''}">
+                    <a href="https://shop.jypesausa.com" class="lang-option ${lang === 'en' ? 'active' : ''}">
                         <span class="lang-flag">🇺🇸</span>
                         <span class="lang-name">English</span>
                     </a>
@@ -1342,7 +1342,7 @@ ${mobileProductsHtml}
             <div style="display: flex; gap: 16px; align-items: center; justify-content: center;">
                 <a href="https://jypesa.com" class="mob-lang-btn ${lang === 'es' ? 'active' : ''}">Español</a>
                 <span style="color: #bbb;">|</span>
-                <a href="https://jypesausa.com" class="mob-lang-btn ${lang === 'en' ? 'active' : ''}">English</a>
+                <a href="https://shop.jypesausa.com" class="mob-lang-btn ${lang === 'en' ? 'active' : ''}">English</a>
             </div>
         </li>
         <li class="mob-item mob-actions-item" style="padding: 20px 0 40px; border-bottom: none;">
